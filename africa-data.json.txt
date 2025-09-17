@@ -1,0 +1,13 @@
+[
+  {"ar":"مصر","en":"Egypt","capital":"القاهرة","population":"104,124,440","pop_year":"2022","language":"العربية","wiki":"https://ar.wikipedia.org/wiki/مصر","iso":"EG"},
+  {"ar":"الجزائر","en":"Algeria","capital":"الجزائر العاصمة","population":"44,178,884","pop_year":"2022","language":"العربية، الأمازيغية","wiki":"https://ar.wikipedia.org/wiki/الجزائر","iso":"DZ"},
+  {"ar":"السودان","en":"Sudan","capital":"الخرطوم","population":"45,992,020","pop_year":"2022","language":"العربية، الإنجليزية","wiki":"https://ar.wikipedia.org/wiki/السودان","iso":"SD"},
+  {"ar":"ليبيا","en":"Libya","capital":"طرابلس","population":"6,812,341","pop_year":"2022","language":"العربية","wiki":"https://ar.wikipedia.org/wiki/ليبيا","iso":"LY"},
+  {"ar":"المغرب","en":"Morocco","capital":"الرباط","population":"37,840,044","pop_year":"2022","language":"العربية، الأمازيغية","wiki":"https://ar.wikipedia.org/wiki/المغرب","iso":"MA"},
+  {"ar":"تونس","en":"Tunisia","capital":"تونس","population":"12,458,223","pop_year":"2022","language":"العربية","wiki":"https://ar.wikipedia.org/wiki/تونس","iso":"TN"},
+  {"ar":"تشاد","en":"Chad","capital":"نجامينا","population":"18,278,568","pop_year":"2022","language":"العربية، الفرنسية","wiki":"https://ar.wikipedia.org/wiki/تشاد","iso":"TD"},
+  {"ar":"نيجيريا","en":"Nigeria","capital":"أبوجا","population":"223,804,632","pop_year":"2023","language":"الإنجليزية","wiki":"https://ar.wikipedia.org/wiki/نيجيريا","iso":"NG"},
+  {"ar":"جنوب أفريقيا","en":"South Africa","capital":"بريتوريا","population":"60,414,495","pop_year":"2022","language":"الإنجليزية، الأفريقانية، الزولو، وغيرها","wiki":"https://ar.wikipedia.org/wiki/جنوب_أفريقيا","iso":"ZA"},
+  {"ar":"أنغولا","en":"Angola","capital":"لواندا","population":"36,684,202","pop_year":"2022","language":"البرتغالية","wiki":"https://ar.wikipedia.org/wiki/أنغولا","iso":"AO"},
+  // ... أكمل لجميع 54 دولة أفريقية بنفس الأسلوب ...
+]

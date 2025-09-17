@@ -1,0 +1,12 @@
+ar,en,capital,population,pop_year,language,wiki,iso
+مصر,Egypt,القاهرة,104124440,2022,العربية,https://ar.wikipedia.org/wiki/مصر,EG
+الجزائر,Algeria,الجزائر العاصمة,44178884,2022,العربية، الأمازيغية,https://ar.wikipedia.org/wiki/الجزائر,DZ
+السودان,Sudan,الخرطوم,45992020,2022,العربية، الإنجليزية,https://ar.wikipedia.org/wiki/السودان,SD
+ليبيا,Libya,طرابلس,6812341,2022,العربية,https://ar.wikipedia.org/wiki/ليبيا,LY
+المغرب,Morocco,الرباط,37840044,2022,العربية، الأمازيغية,https://ar.wikipedia.org/wiki/المغرب,MA
+تونس,Tunisia,تونس,12458223,2022,العربية,https://ar.wikipedia.org/wiki/تونس,TN
+تشاد,Chad,نجامينا,18278568,2022,العربية، الفرنسية,https://ar.wikipedia.org/wiki/تشاد,TD
+نيجيريا,Nigeria,أبوجا,223804632,2023,الإنجليزية,https://ar.wikipedia.org/wiki/نيجيريا,NG
+جنوب أفريقيا,South Africa,بريتوريا,60414495,2022,الإنجليزية، الأفريقانية، الزولو، وغيرها,https://ar.wikipedia.org/wiki/جنوب_أفريقيا,ZA
+أنغولا,Angola,لواندا,36684202,2022,البرتغالية,https://ar.wikipedia.org/wiki/أنغولا,AO
+// ... أكمل لباقي 54 دولة بالترتيب ...
